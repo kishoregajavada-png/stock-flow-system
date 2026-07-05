@@ -1,0 +1,538 @@
+{
+    "products": [
+        {
+            "name": "Tata Salt 1kg",
+            "category": "Grains & Pulses",
+            "min_stock_threshold": 10,
+            "barcode": "8901058002315",
+            "total_current_stock": 39,
+            "_id": "6a44b092daf4b884cd780ef6"
+        },
+        {
+            "name": "Fortune Sunflower Oil 1L",
+            "category": "Dairy, Oils & Eggs",
+            "min_stock_threshold": 8,
+            "barcode": "8906007281314",
+            "total_current_stock": 15,
+            "_id": "6a44b092daf4b884cd780ef7"
+        },
+        {
+            "name": "Aashirvaad Atta 5kg",
+            "category": "Grains & Pulses",
+            "min_stock_threshold": 5,
+            "barcode": "8901725181224",
+            "total_current_stock": 3,
+            "_id": "6a44b092daf4b884cd780ef8"
+        },
+        {
+            "name": "Amul Butter 100g",
+            "category": "Dairy, Oils & Eggs",
+            "min_stock_threshold": 6,
+            "barcode": "8901262010041",
+            "total_current_stock": 25,
+            "_id": "6a44b092daf4b884cd780ef9"
+        },
+        {
+            "name": "Maggi Noodles 2-Min 70g",
+            "category": "Snacks & Packaged",
+            "min_stock_threshold": 15,
+            "barcode": "8901058895627",
+            "total_current_stock": 112,
+            "_id": "6a44b092daf4b884cd780efa"
+        },
+        {
+            "name": "Colgate Strong Teeth 150g",
+            "category": "Personal Care",
+            "min_stock_threshold": 5,
+            "barcode": "8901147035651",
+            "total_current_stock": 20,
+            "_id": "6a44b092daf4b884cd780efb"
+        },
+        {
+            "name": "Vim Dishwash Bar 155g",
+            "category": "Household",
+            "min_stock_threshold": 10,
+            "barcode": "8901030753006",
+            "total_current_stock": 0,
+            "_id": "6a44b092daf4b884cd780efc"
+        },
+        {
+            "name": "Britannia Marie Gold 250g",
+            "category": "Snacks & Packaged",
+            "min_stock_threshold": 12,
+            "barcode": "8901063142273",
+            "total_current_stock": 30,
+            "_id": "6a44b092daf4b884cd780efd"
+        },
+        {
+            "name": "Brooke Bond Red Label Tea 250g",
+            "category": "Beverages",
+            "min_stock_threshold": 5,
+            "barcode": "8901030784963",
+            "total_current_stock": 18,
+            "_id": "6a44b092daf4b884cd780efe"
+        },
+        {
+            "barcode": "4567890",
+            "name": "sugar",
+            "category": "Household",
+            "min_stock_threshold": 50,
+            "total_current_stock": 180,
+            "_id": "6a44f4a4f3317c0586a9e455"
+        }
+    ],
+    "inventory_batches": [
+        {
+            "product_id": "6a44b092daf4b884cd780ef6",
+            "cost_price": 18.0,
+            "selling_price": 22.0,
+            "quantity_received": 30,
+            "quantity_remaining": 0,
+            "supplier_name": "Standard Wholesalers",
+            "inward_date": "2026-07-01T06:15:46.489012",
+            "_id": "6a44b092daf4b884cd780eff"
+        },
+        {
+            "product_id": "6a44b092daf4b884cd780ef6",
+            "cost_price": 19.0,
+            "selling_price": 24.0,
+            "quantity_received": 50,
+            "quantity_remaining": 0,
+            "supplier_name": "Standard Wholesalers",
+            "inward_date": "2026-07-01T06:15:46.530410",
+            "_id": "6a44b092daf4b884cd780f00"
+        },
+        {
+            "product_id": "6a44b092daf4b884cd780ef7",
+            "cost_price": 110.0,
+            "selling_price": 135.0,
+            "quantity_received": 20,
+            "quantity_remaining": 15,
+            "supplier_name": "Standard Wholesalers",
+            "inward_date": "2026-07-01T06:15:46.589577",
+            "_id": "6a44b092daf4b884cd780f01"
+        },
+        {
+            "product_id": "6a44b092daf4b884cd780ef8",
+            "cost_price": 210.0,
+            "selling_price": 250.0,
+            "quantity_received": 15,
+            "quantity_remaining": 3,
+            "supplier_name": "Standard Wholesalers",
+            "inward_date": "2026-07-01T06:15:46.629246",
+            "_id": "6a44b092daf4b884cd780f02"
+        },
+        {
+            "product_id": "6a44b092daf4b884cd780ef9",
+            "cost_price": 42.0,
+            "selling_price": 50.0,
+            "quantity_received": 30,
+            "quantity_remaining": 25,
+            "supplier_name": "Standard Wholesalers",
+            "inward_date": "2026-07-01T06:15:46.668837",
+            "_id": "6a44b092daf4b884cd780f03"
+        },
+        {
+            "product_id": "6a44b092daf4b884cd780efa",
+            "cost_price": 11.5,
+            "selling_price": 14.0,
+            "quantity_received": 100,
+            "quantity_remaining": 12,
+            "supplier_name": "Standard Wholesalers",
+            "inward_date": "2026-07-01T06:15:46.720298",
+            "_id": "6a44b092daf4b884cd780f04"
+        },
+        {
+            "product_id": "6a44b092daf4b884cd780efa",
+            "cost_price": 12.0,
+            "selling_price": 14.0,
+            "quantity_received": 100,
+            "quantity_remaining": 100,
+            "supplier_name": "Standard Wholesalers",
+            "inward_date": "2026-07-01T06:15:46.760168",
+            "_id": "6a44b092daf4b884cd780f05"
+        },
+        {
+            "product_id": "6a44b092daf4b884cd780efb",
+            "cost_price": 50.0,
+            "selling_price": 65.0,
+            "quantity_received": 25,
+            "quantity_remaining": 20,
+            "supplier_name": "Standard Wholesalers",
+            "inward_date": "2026-07-01T06:15:46.798396",
+            "_id": "6a44b092daf4b884cd780f06"
+        },
+        {
+            "product_id": "6a44b092daf4b884cd780efc",
+            "cost_price": 8.0,
+            "selling_price": 10.0,
+            "quantity_received": 50,
+            "quantity_remaining": 0,
+            "supplier_name": "Standard Wholesalers",
+            "inward_date": "2026-07-01T06:15:46.840427",
+            "_id": "6a44b092daf4b884cd780f07"
+        },
+        {
+            "product_id": "6a44b092daf4b884cd780efd",
+            "cost_price": 22.0,
+            "selling_price": 30.0,
+            "quantity_received": 40,
+            "quantity_remaining": 30,
+            "supplier_name": "Standard Wholesalers",
+            "inward_date": "2026-07-01T06:15:46.882128",
+            "_id": "6a44b092daf4b884cd780f08"
+        },
+        {
+            "product_id": "6a44b092daf4b884cd780efe",
+            "cost_price": 70.0,
+            "selling_price": 90.0,
+            "quantity_received": 20,
+            "quantity_remaining": 18,
+            "supplier_name": "Standard Wholesalers",
+            "inward_date": "2026-07-01T06:15:46.909158",
+            "_id": "6a44b092daf4b884cd780f09"
+        },
+        {
+            "product_id": "6a44b092daf4b884cd780ef6",
+            "cost_price": 10.0,
+            "selling_price": 15.0,
+            "quantity_received": 20,
+            "quantity_remaining": 2,
+            "supplier_name": "srinivas",
+            "inward_date": "2026-07-01T11:01:46.368102",
+            "_id": "6a44f39af3317c0586a9e44f"
+        },
+        {
+            "product_id": "6a44b092daf4b884cd780ef6",
+            "cost_price": 10.0,
+            "selling_price": 15.0,
+            "quantity_received": 20,
+            "quantity_remaining": 20,
+            "supplier_name": "srinivas",
+            "inward_date": "2026-07-01T11:02:07.391695",
+            "_id": "6a44f3aff3317c0586a9e450"
+        },
+        {
+            "product_id": "6a44f4a4f3317c0586a9e455",
+            "cost_price": 40.0,
+            "selling_price": 45.0,
+            "quantity_received": 30,
+            "quantity_remaining": 30,
+            "supplier_name": "srinivas",
+            "inward_date": "2026-07-01T11:06:34.289424",
+            "_id": "6a44f4baf3317c0586a9e456"
+        },
+        {
+            "product_id": "6a44f4a4f3317c0586a9e455",
+            "cost_price": 40.0,
+            "selling_price": 45.0,
+            "quantity_received": 150,
+            "quantity_remaining": 150,
+            "supplier_name": "srinivas",
+            "inward_date": "2026-07-01T11:07:09.192456",
+            "_id": "6a44f4ddf3317c0586a9e457"
+        },
+        {
+            "product_id": "6a44b092daf4b884cd780ef6",
+            "cost_price": 34.0,
+            "selling_price": 38.0,
+            "quantity_received": 12,
+            "quantity_remaining": 12,
+            "supplier_name": "srinivas",
+            "inward_date": "2026-07-01T11:25:56.457935",
+            "_id": "6a44f944f3317c0586a9e45b"
+        },
+        {
+            "product_id": "6a44b092daf4b884cd780ef6",
+            "cost_price": 10.0,
+            "selling_price": 15.0,
+            "quantity_received": 5,
+            "quantity_remaining": 5,
+            "supplier_name": "Test Supplier",
+            "inward_date": "2026-07-05T18:07:27.061299",
+            "_id": "6a4a9d5f55ce0dae1b706f1c"
+        }
+    ],
+    "sales_transactions": [
+        {
+            "transaction_date": "2026-07-01T06:15:46.950575",
+            "subtotal": 520.0,
+            "discount_amount": 5.0,
+            "final_total": 515.0,
+            "payment_mode": "Cash",
+            "customer_name": "Karan Johar",
+            "customer_phone": "9898989898",
+            "_id": "6a44b092daf4b884cd780f0a"
+        },
+        {
+            "transaction_date": "2026-07-01T06:15:47.037404",
+            "subtotal": 1300.0,
+            "discount_amount": 10.0,
+            "final_total": 1290.0,
+            "payment_mode": "UPI",
+            "customer_name": "Alia Bhatt",
+            "customer_phone": "9797979797",
+            "_id": "6a44b093daf4b884cd780f0e"
+        },
+        {
+            "transaction_date": "2026-07-01T06:15:47.123357",
+            "subtotal": 710.0,
+            "discount_amount": 0.0,
+            "final_total": 710.0,
+            "payment_mode": "Credit",
+            "customer_name": "Shyam Sundar",
+            "customer_phone": "9123456789",
+            "_id": "6a44b093daf4b884cd780f12"
+        },
+        {
+            "transaction_date": "2026-07-01T06:22:19.975643",
+            "subtotal": 22.0,
+            "discount_amount": 0.0,
+            "final_total": 22.0,
+            "payment_mode": "Credit",
+            "customer_name": "Ledger Quick Sale",
+            "customer_phone": "",
+            "_id": "6a44b21bdaf4b884cd780f16"
+        },
+        {
+            "transaction_date": "2026-07-01T11:02:31.641881",
+            "subtotal": 22.0,
+            "discount_amount": 0.0,
+            "final_total": 22.0,
+            "payment_mode": "Cash",
+            "customer_name": "Ledger Quick Sale",
+            "customer_phone": "",
+            "_id": "6a44f3c7f3317c0586a9e451"
+        },
+        {
+            "transaction_date": "2026-07-01T11:02:36.586936",
+            "subtotal": 22.0,
+            "discount_amount": 0.0,
+            "final_total": 22.0,
+            "payment_mode": "Cash",
+            "customer_name": "Ledger Quick Sale",
+            "customer_phone": "",
+            "_id": "6a44f3ccf3317c0586a9e453"
+        },
+        {
+            "transaction_date": "2026-07-01T11:25:29.780178",
+            "subtotal": 922.0,
+            "discount_amount": 0.0,
+            "final_total": 922.0,
+            "payment_mode": "Cash",
+            "customer_name": "Ledger Quick Sale",
+            "customer_phone": "",
+            "_id": "6a44f929f3317c0586a9e458"
+        },
+        {
+            "transaction_date": "2026-07-05T18:24:48.163914",
+            "subtotal": 612.0,
+            "discount_amount": 0.0,
+            "final_total": 612.0,
+            "payment_mode": "Cash",
+            "customer_name": "Ledger Quick Sale",
+            "customer_phone": "",
+            "_id": "6a4aa1703459be94f96f67a8"
+        },
+        {
+            "transaction_date": "2026-07-05T18:25:01.041370",
+            "subtotal": 75.0,
+            "discount_amount": 0.0,
+            "final_total": 75.0,
+            "payment_mode": "Cash",
+            "customer_name": "Ledger Quick Sale",
+            "customer_phone": "",
+            "_id": "6a4aa17d3459be94f96f67ab"
+        },
+        {
+            "transaction_date": "2026-07-05T18:31:12.513660",
+            "subtotal": 15.0,
+            "discount_amount": 0.0,
+            "final_total": 15.0,
+            "payment_mode": "Cash",
+            "customer_name": "Ledger Quick Sale",
+            "customer_phone": "",
+            "_id": "6a4aa2f03459be94f96f67ad"
+        }
+    ],
+    "sales_items": [
+        {
+            "product_id": "6a44b092daf4b884cd780ef6",
+            "batch_id": "6a44b092daf4b884cd780eff",
+            "quantity": 5,
+            "unit_price": 22.0,
+            "unit_cost_price": 18.0,
+            "transaction_id": "6a44b092daf4b884cd780f0a",
+            "_id": "6a44b092daf4b884cd780f0b"
+        },
+        {
+            "product_id": "6a44b092daf4b884cd780ef7",
+            "batch_id": "6a44b092daf4b884cd780f01",
+            "quantity": 2,
+            "unit_price": 135.0,
+            "unit_cost_price": 110.0,
+            "transaction_id": "6a44b092daf4b884cd780f0a",
+            "_id": "6a44b093daf4b884cd780f0c"
+        },
+        {
+            "product_id": "6a44b092daf4b884cd780efa",
+            "batch_id": "6a44b092daf4b884cd780f04",
+            "quantity": 10,
+            "unit_price": 14.0,
+            "unit_cost_price": 11.5,
+            "transaction_id": "6a44b092daf4b884cd780f0a",
+            "_id": "6a44b093daf4b884cd780f0d"
+        },
+        {
+            "product_id": "6a44b092daf4b884cd780ef8",
+            "batch_id": "6a44b092daf4b884cd780f02",
+            "quantity": 4,
+            "unit_price": 250.0,
+            "unit_cost_price": 210.0,
+            "transaction_id": "6a44b093daf4b884cd780f0e",
+            "_id": "6a44b093daf4b884cd780f0f"
+        },
+        {
+            "product_id": "6a44b092daf4b884cd780ef9",
+            "batch_id": "6a44b092daf4b884cd780f03",
+            "quantity": 3,
+            "unit_price": 50.0,
+            "unit_cost_price": 42.0,
+            "transaction_id": "6a44b093daf4b884cd780f0e",
+            "_id": "6a44b093daf4b884cd780f10"
+        },
+        {
+            "product_id": "6a44b092daf4b884cd780efd",
+            "batch_id": "6a44b092daf4b884cd780f08",
+            "quantity": 5,
+            "unit_price": 30.0,
+            "unit_cost_price": 22.0,
+            "transaction_id": "6a44b093daf4b884cd780f0e",
+            "_id": "6a44b093daf4b884cd780f11"
+        },
+        {
+            "product_id": "6a44b092daf4b884cd780ef6",
+            "batch_id": "6a44b092daf4b884cd780eff",
+            "quantity": 15,
+            "unit_price": 22.0,
+            "unit_cost_price": 18.0,
+            "transaction_id": "6a44b093daf4b884cd780f12",
+            "_id": "6a44b093daf4b884cd780f13"
+        },
+        {
+            "product_id": "6a44b092daf4b884cd780efa",
+            "batch_id": "6a44b092daf4b884cd780f04",
+            "quantity": 20,
+            "unit_price": 14.0,
+            "unit_cost_price": 11.5,
+            "transaction_id": "6a44b093daf4b884cd780f12",
+            "_id": "6a44b093daf4b884cd780f14"
+        },
+        {
+            "product_id": "6a44b092daf4b884cd780efc",
+            "batch_id": "6a44b092daf4b884cd780f07",
+            "quantity": 10,
+            "unit_price": 10.0,
+            "unit_cost_price": 8.0,
+            "transaction_id": "6a44b093daf4b884cd780f12",
+            "_id": "6a44b093daf4b884cd780f15"
+        },
+        {
+            "product_id": "6a44b092daf4b884cd780ef6",
+            "batch_id": "6a44b092daf4b884cd780eff",
+            "quantity": 1,
+            "unit_price": 22.0,
+            "unit_cost_price": 18.0,
+            "transaction_id": "6a44b21bdaf4b884cd780f16",
+            "_id": "6a44b21cdaf4b884cd780f17"
+        },
+        {
+            "product_id": "6a44b092daf4b884cd780ef6",
+            "batch_id": "6a44b092daf4b884cd780eff",
+            "quantity": 1,
+            "unit_price": 22.0,
+            "unit_cost_price": 18.0,
+            "transaction_id": "6a44f3c7f3317c0586a9e451",
+            "_id": "6a44f3c7f3317c0586a9e452"
+        },
+        {
+            "product_id": "6a44b092daf4b884cd780ef6",
+            "batch_id": "6a44b092daf4b884cd780eff",
+            "quantity": 1,
+            "unit_price": 22.0,
+            "unit_cost_price": 18.0,
+            "transaction_id": "6a44f3ccf3317c0586a9e453",
+            "_id": "6a44f3ccf3317c0586a9e454"
+        },
+        {
+            "product_id": "6a44b092daf4b884cd780ef6",
+            "batch_id": "6a44b092daf4b884cd780eff",
+            "quantity": 7,
+            "unit_price": 22.0,
+            "unit_cost_price": 18.0,
+            "transaction_id": "6a44f929f3317c0586a9e458",
+            "_id": "6a44f929f3317c0586a9e459"
+        },
+        {
+            "product_id": "6a44b092daf4b884cd780ef6",
+            "batch_id": "6a44b092daf4b884cd780f00",
+            "quantity": 32,
+            "unit_price": 24.0,
+            "unit_cost_price": 19.0,
+            "transaction_id": "6a44f929f3317c0586a9e458",
+            "_id": "6a44f929f3317c0586a9e45a"
+        },
+        {
+            "product_id": "6a44b092daf4b884cd780ef6",
+            "batch_id": "6a44b092daf4b884cd780f00",
+            "quantity": 18,
+            "unit_price": 24.0,
+            "unit_cost_price": 19.0,
+            "transaction_id": "6a4aa1703459be94f96f67a8",
+            "_id": "6a4aa1703459be94f96f67a9"
+        },
+        {
+            "product_id": "6a44b092daf4b884cd780ef6",
+            "batch_id": "6a44f39af3317c0586a9e44f",
+            "quantity": 12,
+            "unit_price": 15.0,
+            "unit_cost_price": 10.0,
+            "transaction_id": "6a4aa1703459be94f96f67a8",
+            "_id": "6a4aa1703459be94f96f67aa"
+        },
+        {
+            "product_id": "6a44b092daf4b884cd780ef6",
+            "batch_id": "6a44f39af3317c0586a9e44f",
+            "quantity": 5,
+            "unit_price": 15.0,
+            "unit_cost_price": 10.0,
+            "transaction_id": "6a4aa17d3459be94f96f67ab",
+            "_id": "6a4aa17d3459be94f96f67ac"
+        },
+        {
+            "product_id": "6a44b092daf4b884cd780ef6",
+            "batch_id": "6a44f39af3317c0586a9e44f",
+            "quantity": 1,
+            "unit_price": 15.0,
+            "unit_cost_price": 10.0,
+            "transaction_id": "6a4aa2f03459be94f96f67ad",
+            "_id": "6a4aa2f03459be94f96f67ae"
+        }
+    ],
+    "users": [
+        {
+            "name": "Savita Devi",
+            "phone_number": "9999988888",
+            "role": "Admin",
+            "hashed_pin": "1234",
+            "_id": "6a44b092daf4b884cd780ef4"
+        },
+        {
+            "name": "Raju Kumar",
+            "phone_number": "7777766666",
+            "role": "Staff",
+            "hashed_pin": "5678",
+            "_id": "6a44b092daf4b884cd780ef5"
+        }
+    ]
+}
